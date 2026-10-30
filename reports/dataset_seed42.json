@@ -1,0 +1,2816 @@
+{
+  "seed": 42,
+  "today": "2026-06-30",
+  "books": [
+    {
+      "isbn": "978-0-18-196001-0",
+      "title": "Harum",
+      "author": "Arş. Gör. Sıylıhan Akbaş Durmuş",
+      "year": 1981,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-433-21819-7",
+      "title": "Universal solution-oriented standardization",
+      "author": "Yrd. Doç. Laika Ahter İnönü Sezgin",
+      "year": 2019,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-01-338908-8",
+      "title": "Laboriosam",
+      "author": "Çokan Şama",
+      "year": 1977,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-940781-61-7",
+      "title": "Modi",
+      "author": "Matthew Gardner",
+      "year": 2019,
+      "copies": 2
+    },
+    {
+      "isbn": "978-0-341-31647-3",
+      "title": "Face-to-face local parallelism",
+      "author": "Sean Blake",
+      "year": 1950,
+      "copies": 5
+    },
+    {
+      "isbn": "978-0-276-48350-9",
+      "title": "Explicabo pariatur praesentium placeat",
+      "author": "Ülküdeş Gülel Gülen",
+      "year": 1969,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-376-72423-3",
+      "title": "Recently future",
+      "author": "Tyler Rogers",
+      "year": 1998,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-931034-13-5",
+      "title": "Cross-group homogeneous attitude",
+      "author": "Jamie Chavez",
+      "year": 1983,
+      "copies": 5
+    },
+    {
+      "isbn": "978-0-226-91669-9",
+      "title": "Devolved multimedia methodology",
+      "author": "Carla Kelly",
+      "year": 1965,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-5146-2704-4",
+      "title": "Synchronized encompassing standardization",
+      "author": "Teber Gençay Karadeniz Şener",
+      "year": 1996,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-70154-303-4",
+      "title": "Distributed holistic task-force",
+      "author": "Yücelen Soylu",
+      "year": 1979,
+      "copies": 5
+    },
+    {
+      "isbn": "978-1-82489-638-3",
+      "title": "Virtual national throughput",
+      "author": "Piran Nurda Dumanlı",
+      "year": 1979,
+      "copies": 5
+    },
+    {
+      "isbn": "978-0-15-098393-4",
+      "title": "Synergized secondary archive",
+      "author": "Yalın Şener",
+      "year": 1996,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-564-13953-8",
+      "title": "Focused asymmetric alliance",
+      "author": "Çev. Tüzeer Nurullah Bilir",
+      "year": 1984,
+      "copies": 3
+    },
+    {
+      "isbn": "978-1-72423-884-9",
+      "title": "Repellat",
+      "author": "Prof. Rebihat Akar Sakarya",
+      "year": 1971,
+      "copies": 2
+    },
+    {
+      "isbn": "978-0-651-33387-0",
+      "title": "Explicabo illum",
+      "author": "Uz. Laze Seyhan Yüksel",
+      "year": 1984,
+      "copies": 3
+    },
+    {
+      "isbn": "978-0-13-267736-3",
+      "title": "Repellat sequi",
+      "author": "Öğr. Abdulgazi Kısakürek",
+      "year": 1957,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-101-22691-9",
+      "title": "Investment on gun young",
+      "author": "Kyle Mcdonald",
+      "year": 1958,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-146-27048-9",
+      "title": "Wife team activity result",
+      "author": "Gazel Bilir",
+      "year": 1611,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-219-13619-6",
+      "title": "Quasi aperiam et amet labore",
+      "author": "Tayaydın Atalay Seven",
+      "year": 1779,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-893252-88-2",
+      "title": "Virtual context-sensitive middleware",
+      "author": "Hayel Eraslan",
+      "year": 2021,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-5107-9911-0",
+      "title": "Adaptive radical Graphic Interface",
+      "author": "Emine. İhsanoğlu",
+      "year": 2024,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-4278-4980-9",
+      "title": "Pre-emptive 3rdgeneration budgetary management",
+      "author": "Sherry Decker",
+      "year": 1520,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-4935-3487-6",
+      "title": "Devolved empowering budgetary management",
+      "author": "Anthony Humphrey",
+      "year": 1964,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-242-78680-8",
+      "title": "Odio repudiandae",
+      "author": "Uğurkan Akçay",
+      "year": 1999,
+      "copies": 2
+    },
+    {
+      "isbn": "978-0-7182-2782-1",
+      "title": "Alias fuga mollitia inventore aliquam",
+      "author": "Gülözge Hurican Ülker Sakarya",
+      "year": 2020,
+      "copies": 5
+    },
+    {
+      "isbn": "978-0-8346-5787-8",
+      "title": "News",
+      "author": "Av. Buhari Özçam Sezgin",
+      "year": 2018,
+      "copies": 5
+    },
+    {
+      "isbn": "978-0-315-09839-8",
+      "title": "Open-source 4thgeneration conglomeration",
+      "author": "Benjamin Welch",
+      "year": 1964,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-7337-5433-3",
+      "title": "Future-proofed cohesive toolset",
+      "author": "Korugan Şama",
+      "year": 1983,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-86850-142-7",
+      "title": "Attack all form method",
+      "author": "John Ryan",
+      "year": 1895,
+      "copies": 3
+    },
+    {
+      "isbn": "978-0-7631-1656-9",
+      "title": "Customer-focused radical Internet solution",
+      "author": "Scott Brown",
+      "year": 1975,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-406-08835-2",
+      "title": "Streamlined secondary attitude",
+      "author": "Nicholas Mcbride",
+      "year": 2017,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-338-72624-7",
+      "title": "Numquam optio commodi tempore",
+      "author": "Shannon Jones",
+      "year": 1996,
+      "copies": 5
+    },
+    {
+      "isbn": "978-0-326-77360-4",
+      "title": "Better present",
+      "author": "Aaron Myers",
+      "year": 2022,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-68723-430-8",
+      "title": "Ergonomic intangible secured line",
+      "author": "Rayla Zülbiye Karadeniz",
+      "year": 1958,
+      "copies": 5
+    },
+    {
+      "isbn": "978-1-77738-721-1",
+      "title": "Illo",
+      "author": "Kimberly Adkins",
+      "year": 2010,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-332-00379-2",
+      "title": "Centralized actuating paradigm",
+      "author": "Öğr. Ünal Gülhisar Demirel Sezer",
+      "year": 2004,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-8121-9136-3",
+      "title": "Me system",
+      "author": "Steve Sanchez",
+      "year": 2001,
+      "copies": 3
+    },
+    {
+      "isbn": "978-0-287-08317-0",
+      "title": "Omnis ab quibusdam",
+      "author": "Dr. Yurtseven Öncel Tevetoğlu Hayrioğlu",
+      "year": 1681,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-998543-53-3",
+      "title": "Right-sized 6thgeneration process improvement",
+      "author": "Carlos Brewer",
+      "year": 1952,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-143-45581-0",
+      "title": "Ipsum quibusdam saepe eius quod laborum",
+      "author": "Ekber Kısakürek",
+      "year": 1959,
+      "copies": 3
+    },
+    {
+      "isbn": "978-1-107-99118-7",
+      "title": "At",
+      "author": "Derek Mahoney",
+      "year": 1954,
+      "copies": 5
+    },
+    {
+      "isbn": "978-0-7849-8084-2",
+      "title": "Cloned dynamic hub",
+      "author": "Ashley Humphrey",
+      "year": 1985,
+      "copies": 3
+    },
+    {
+      "isbn": "978-1-05-466889-7",
+      "title": "Expanded intangible info-mediaries",
+      "author": "Öğr. Kutgün Şafak Soylu",
+      "year": 2023,
+      "copies": 2
+    },
+    {
+      "isbn": "978-0-18-244935-4",
+      "title": "Networked global secured line",
+      "author": "Uz. Zahfer Arziye Çamurcuoğlu Gülen",
+      "year": 2002,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-04-653755-5",
+      "title": "Configurable secondary interface",
+      "author": "Mark Baker",
+      "year": 1995,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-4005-2427-3",
+      "title": "Pre-emptive eco-centric application",
+      "author": "Jessica Smith",
+      "year": 1477,
+      "copies": 3
+    },
+    {
+      "isbn": "978-0-10-033092-4",
+      "title": "Ad",
+      "author": "Necmettin Ülker",
+      "year": 1993,
+      "copies": 5
+    },
+    {
+      "isbn": "978-0-8059-8262-6",
+      "title": "Veniam iure",
+      "author": "Jacob Fitzpatrick",
+      "year": 2018,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-190-49663-7",
+      "title": "Robust real-time synergy",
+      "author": "Dr. Vedat Önel Hançer",
+      "year": 2009,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-331-58692-0",
+      "title": "Animi",
+      "author": "Cynthia Martin",
+      "year": 2020,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-671-65726-0",
+      "title": "Enhanced incremental algorithm",
+      "author": "Şöhret Sezgin",
+      "year": 1878,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-342-16073-7",
+      "title": "Since",
+      "author": "Thomas Bailey",
+      "year": 2012,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-5414-5868-0",
+      "title": "Focused directional algorithm",
+      "author": "Eşref Akgündüz",
+      "year": 1957,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-5075-2735-1",
+      "title": "Managed 4thgeneration budgetary management",
+      "author": "Debbie Carpenter",
+      "year": 1585,
+      "copies": 5
+    },
+    {
+      "isbn": "978-1-69816-934-7",
+      "title": "Although others",
+      "author": "Jeffrey Meyer",
+      "year": 2021,
+      "copies": 3
+    },
+    {
+      "isbn": "978-1-61595-148-2",
+      "title": "Veniam assumenda",
+      "author": "Jason Powell",
+      "year": 1977,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-366-29946-1",
+      "title": "Officia laudantium recusandae at dolore porro",
+      "author": "April Mitchell",
+      "year": 1990,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-77387-214-8",
+      "title": "Optional zero tolerance paradigm",
+      "author": "Mackenzie Rogers",
+      "year": 2017,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-320-03791-7",
+      "title": "Versatile disintermediate service-desk",
+      "author": "Stephen Johnston",
+      "year": 1973,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-632-87083-7",
+      "title": "Manager during",
+      "author": "Barbara Anderson",
+      "year": 2022,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-79868-727-7",
+      "title": "Earum",
+      "author": "Öğr. Doğuhan Korutürk",
+      "year": 2003,
+      "copies": 3
+    },
+    {
+      "isbn": "978-1-71434-558-8",
+      "title": "Else easy point she miss",
+      "author": "Chris Reyes",
+      "year": 1983,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-16-658760-7",
+      "title": "Eos facere",
+      "author": "Eskinalp Türk",
+      "year": 2000,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-69096-705-7",
+      "title": "Eos velit odit",
+      "author": "Server Arslan",
+      "year": 1959,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-7346-7065-6",
+      "title": "Innovative web-enabled info-mediaries",
+      "author": "Rebecca Ramsey",
+      "year": 1501,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-71167-190-1",
+      "title": "Try wonder move trade option",
+      "author": "Ürfettin Durdu",
+      "year": 1994,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-86999-386-6",
+      "title": "Because",
+      "author": "Brandy Murray",
+      "year": 2006,
+      "copies": 5
+    },
+    {
+      "isbn": "978-1-375-56464-9",
+      "title": "Ever",
+      "author": "Julie Curry",
+      "year": 2017,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-341-23281-0",
+      "title": "Yourself glass practice",
+      "author": "Kösemen Dumanlı",
+      "year": 1963,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-309-23271-5",
+      "title": "Vision-oriented solution-oriented analyzer",
+      "author": "Çev. Yaltırak Fazul Sezer",
+      "year": 1830,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-936183-24-1",
+      "title": "Re-contextualized didactic Local Area Network",
+      "author": "Altuğ Aksu",
+      "year": 1976,
+      "copies": 3
+    },
+    {
+      "isbn": "978-0-9912419-0-3",
+      "title": "Total eco-centric throughput",
+      "author": "Laura Odonnell",
+      "year": 1983,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-319-31491-0",
+      "title": "Persistent system-worthy framework",
+      "author": "Kylie Williams",
+      "year": 1883,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-85067-165-0",
+      "title": "Public-key interactive protocol",
+      "author": "Mengi Yılma Hayrioğlu",
+      "year": 1985,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-9904902-7-2",
+      "title": "Sharable logistical strategy",
+      "author": "Christopher Boyd",
+      "year": 1983,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-175-65512-7",
+      "title": "Pattern try simple let",
+      "author": "Leslie Morris",
+      "year": 2021,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-7996-5075-4",
+      "title": "Fully-configurable background focus group",
+      "author": "Daniel Salinas",
+      "year": 1803,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-545-16808-3",
+      "title": "Evidence other they",
+      "author": "Kellie Lee",
+      "year": 1968,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-9770-3482-3",
+      "title": "Front-line uniform installation",
+      "author": "Peter Vaughn DDS",
+      "year": 1955,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-436-34957-7",
+      "title": "Pre-emptive local utilization",
+      "author": "Teksoy Tevetoğlu",
+      "year": 1963,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-127-48467-6",
+      "title": "Est accusamus illum",
+      "author": "Hailey Barajas",
+      "year": 1833,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-65840-449-5",
+      "title": "Mollitia fugit",
+      "author": "Heather Chavez",
+      "year": 1949,
+      "copies": 5
+    },
+    {
+      "isbn": "978-1-313-51823-9",
+      "title": "Molestiae exercitationem mollitia molestiae",
+      "author": "John Hardy",
+      "year": 1992,
+      "copies": 5
+    },
+    {
+      "isbn": "978-0-343-52408-1",
+      "title": "Rem",
+      "author": "Bayan Muarra Sonnur Demirel",
+      "year": 1963,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-109-47775-7",
+      "title": "Ever window network",
+      "author": "Bayan Egenur Zorlu Zengin",
+      "year": 2008,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-87026-217-3",
+      "title": "Enterprise-wide actuating extranet",
+      "author": "Karen Short",
+      "year": 1979,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-294-13186-4",
+      "title": "Open-architected mobile archive",
+      "author": "Zahfer Kısakürek",
+      "year": 1992,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-964990-91-0",
+      "title": "Other peace simply herself",
+      "author": "Elöve Şener",
+      "year": 2015,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-117-24005-3",
+      "title": "Personal enough ball dream",
+      "author": "Neval Nurdeniz Şafak",
+      "year": 1953,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-19-693792-2",
+      "title": "Minus natus",
+      "author": "Dr. Hürüyet Sevim Eraslan Ülker",
+      "year": 1983,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-59464-743-7",
+      "title": "Persistent executive service-desk",
+      "author": "Brooke Ortiz",
+      "year": 1990,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-959440-64-2",
+      "title": "Like allow explain executive teacher author",
+      "author": "Tali Âdem Soylu",
+      "year": 2023,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-394-21047-6",
+      "title": "Focused empowering toolset",
+      "author": "Emal Burcuhan Çamurcuoğlu Arslan",
+      "year": 1950,
+      "copies": 2
+    },
+    {
+      "isbn": "978-0-02-499471-4",
+      "title": "Operation sound cup boy different chance enter",
+      "author": "Bekbay Çetin",
+      "year": 1975,
+      "copies": 1
+    },
+    {
+      "isbn": "978-1-887719-06-3",
+      "title": "Persistent system-worthy framework",
+      "author": "Sümerya Sezgin",
+      "year": 1921,
+      "copies": 1
+    },
+    {
+      "isbn": "978-0-13-990490-5",
+      "title": "Pm",
+      "author": "Dr. Esmanperi Hafıza Bilge Tarhan",
+      "year": 1988,
+      "copies": 2
+    },
+    {
+      "isbn": "978-1-4296-7175-0",
+      "title": "Virtual web-enabled conglomeration",
+      "author": "Alaz Eraslan Duran",
+      "year": 2001,
+      "copies": 3
+    },
+    {
+      "isbn": "978-1-5125-6746-5",
+      "title": "Persevering holistic service-desk",
+      "author": "Krista Gibson",
+      "year": 2003,
+      "copies": 3
+    },
+    {
+      "isbn": "978-1-09-859317-9",
+      "title": "Education break",
+      "author": "Sharon Bryan",
+      "year": 1988,
+      "copies": 2
+    }
+  ],
+  "members": [
+    {
+      "member_id": "M0001",
+      "name": "Alanalp Akça",
+      "email": "sandovalamy@example.net",
+      "member_type": "staff"
+    },
+    {
+      "member_id": "M0002",
+      "name": "Kerman Ertaş",
+      "email": "elgin11@example.org",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0003",
+      "name": "Peter Garrett",
+      "email": "hbrown@example.org",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0004",
+      "name": "Christina Dunn",
+      "email": "gsensoy@example.net",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0005",
+      "name": "Mark Lloyd",
+      "email": "samuel71@example.org",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0006",
+      "name": "Cedide Nilcan Duran Akçay",
+      "email": "merdi77@example.net",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0007",
+      "name": "Kübran Akar Demir",
+      "email": "lancesmith@example.org",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0008",
+      "name": "Toker Şener",
+      "email": "hdavis@example.net",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0009",
+      "name": "Özel Durdu",
+      "email": "cetinturkalp@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0010",
+      "name": "Üstün Bilge",
+      "email": "karadenizhumeyra@example.net",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0011",
+      "name": "Bruce Collier",
+      "email": "galip90@example.org",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0012",
+      "name": "Tuğrulhan Akatay Yaman Yılmaz",
+      "email": "hacileeraslan@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0013",
+      "name": "Alize Akçay",
+      "email": "scantu@example.com",
+      "member_type": "staff"
+    },
+    {
+      "member_id": "M0014",
+      "name": "Ziyaettin Seven",
+      "email": "robert77@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0015",
+      "name": "Juan Reyes",
+      "email": "gucluayhan@example.com",
+      "member_type": "staff"
+    },
+    {
+      "member_id": "M0016",
+      "name": "Sevican Asu Yorulmaz",
+      "email": "ozorlu@example.net",
+      "member_type": "staff"
+    },
+    {
+      "member_id": "M0017",
+      "name": "Jennifer Villa",
+      "email": "michellehill@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0018",
+      "name": "Doç. Selvi Erdoğan Akçay",
+      "email": "lori44@example.net",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0019",
+      "name": "İlper Durmuş",
+      "email": "nevgin21@example.net",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0020",
+      "name": "Haley Arnold",
+      "email": "cgrimes@example.org",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0021",
+      "name": "Veronica Allen",
+      "email": "ugibson@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0022",
+      "name": "Şide Tunçkılıç Şensoy Akgündüz",
+      "email": "xhall@example.com",
+      "member_type": "staff"
+    },
+    {
+      "member_id": "M0023",
+      "name": "Evan Kennedy",
+      "email": "odumanli@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0024",
+      "name": "Marissa Hernandez",
+      "email": "qhughes@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0025",
+      "name": "Brian Kirk",
+      "email": "martineztammy@example.net",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0026",
+      "name": "Thomas Smith",
+      "email": "sinasi54@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0027",
+      "name": "Mengi Sakarya",
+      "email": "ferdogan@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0028",
+      "name": "Songurkan Selaheddin Durmuş",
+      "email": "robertpena@example.org",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0029",
+      "name": "Okt. Safinaz Ayçan Arslan",
+      "email": "charlesharrington@example.net",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0030",
+      "name": "Sarah Villarreal",
+      "email": "matthew61@example.org",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0031",
+      "name": "Eugene Higgins",
+      "email": "gokcilulker@example.net",
+      "member_type": "staff"
+    },
+    {
+      "member_id": "M0032",
+      "name": "Shelia Johnson",
+      "email": "ergulildiz@example.org",
+      "member_type": "staff"
+    },
+    {
+      "member_id": "M0033",
+      "name": "Asiman Akçay",
+      "email": "maynur36@example.net",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0034",
+      "name": "Darren Davis",
+      "email": "younggabrielle@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0035",
+      "name": "Christopher Evans",
+      "email": "hodgesjane@example.org",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0036",
+      "name": "Frederick Brown",
+      "email": "feremezdurdu@example.com",
+      "member_type": "staff"
+    },
+    {
+      "member_id": "M0037",
+      "name": "Karataş Seven",
+      "email": "rengulyildirim@example.org",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0038",
+      "name": "Kylie Sparks",
+      "email": "nicholas23@example.net",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0039",
+      "name": "Borahan Boynak İnönü",
+      "email": "tasar59@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0040",
+      "name": "Bob Pitts",
+      "email": "aslanasliye@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0041",
+      "name": "Mark Stevens",
+      "email": "tyleraguilar@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0042",
+      "name": "Joshua Jones",
+      "email": "nolansteven@example.org",
+      "member_type": "staff"
+    },
+    {
+      "member_id": "M0043",
+      "name": "İzel Tagangül Fırat",
+      "email": "erguladila@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0044",
+      "name": "Öğr. Sümeyye Alpcan Yılmaz",
+      "email": "vanessa46@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0045",
+      "name": "Joyce Turner",
+      "email": "maksur24@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0046",
+      "name": "Oldağ Korutürk",
+      "email": "gcastaneda@example.com",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0047",
+      "name": "Kavurt Duran",
+      "email": "patrickhoward@example.org",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0048",
+      "name": "Michael Johnson",
+      "email": "beyler60@example.org",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0049",
+      "name": "Jennifer Smith",
+      "email": "ecamurcuoglu@example.org",
+      "member_type": "student"
+    },
+    {
+      "member_id": "M0050",
+      "name": "Stephanie Parsons",
+      "email": "lozanojulie@example.net",
+      "member_type": "staff"
+    }
+  ],
+  "loans": [
+    {
+      "member_id": "M0045",
+      "isbn": "978-1-175-65512-7",
+      "borrow_date": "2026-01-01",
+      "due_date": "2026-01-15",
+      "return_date": "2026-02-01"
+    },
+    {
+      "member_id": "M0015",
+      "isbn": "978-1-332-00379-2",
+      "borrow_date": "2026-01-02",
+      "due_date": "2026-01-30",
+      "return_date": "2026-02-17"
+    },
+    {
+      "member_id": "M0030",
+      "isbn": "978-1-5146-2704-4",
+      "borrow_date": "2026-01-03",
+      "due_date": "2026-01-17",
+      "return_date": "2026-02-16"
+    },
+    {
+      "member_id": "M0017",
+      "isbn": "978-0-436-34957-7",
+      "borrow_date": "2026-01-04",
+      "due_date": "2026-01-18",
+      "return_date": "2026-02-11"
+    },
+    {
+      "member_id": "M0013",
+      "isbn": "978-1-5075-2735-1",
+      "borrow_date": "2026-01-04",
+      "due_date": "2026-02-01",
+      "return_date": "2026-01-12"
+    },
+    {
+      "member_id": "M0042",
+      "isbn": "978-0-219-13619-6",
+      "borrow_date": "2026-01-04",
+      "due_date": "2026-02-01",
+      "return_date": null
+    },
+    {
+      "member_id": "M0005",
+      "isbn": "978-1-931034-13-5",
+      "borrow_date": "2026-01-05",
+      "due_date": "2026-01-19",
+      "return_date": "2026-01-16"
+    },
+    {
+      "member_id": "M0039",
+      "isbn": "978-1-887719-06-3",
+      "borrow_date": "2026-01-05",
+      "due_date": "2026-01-19",
+      "return_date": null
+    },
+    {
+      "member_id": "M0029",
+      "isbn": "978-0-651-33387-0",
+      "borrow_date": "2026-01-06",
+      "due_date": "2026-01-20",
+      "return_date": "2026-02-05"
+    },
+    {
+      "member_id": "M0045",
+      "isbn": "978-0-671-65726-0",
+      "borrow_date": "2026-01-06",
+      "due_date": "2026-01-20",
+      "return_date": "2026-01-24"
+    },
+    {
+      "member_id": "M0032",
+      "isbn": "978-1-61595-148-2",
+      "borrow_date": "2026-01-07",
+      "due_date": "2026-02-04",
+      "return_date": "2026-01-13"
+    },
+    {
+      "member_id": "M0028",
+      "isbn": "978-0-02-499471-4",
+      "borrow_date": "2026-01-07",
+      "due_date": "2026-01-21",
+      "return_date": "2026-01-28"
+    },
+    {
+      "member_id": "M0002",
+      "isbn": "978-1-82489-638-3",
+      "borrow_date": "2026-01-07",
+      "due_date": "2026-01-21",
+      "return_date": null
+    },
+    {
+      "member_id": "M0037",
+      "isbn": "978-0-9904902-7-2",
+      "borrow_date": "2026-01-08",
+      "due_date": "2026-01-22",
+      "return_date": null
+    },
+    {
+      "member_id": "M0044",
+      "isbn": "978-1-68723-430-8",
+      "borrow_date": "2026-01-08",
+      "due_date": "2026-01-22",
+      "return_date": "2026-02-14"
+    },
+    {
+      "member_id": "M0049",
+      "isbn": "978-1-4278-4980-9",
+      "borrow_date": "2026-01-08",
+      "due_date": "2026-01-22",
+      "return_date": "2026-02-08"
+    },
+    {
+      "member_id": "M0029",
+      "isbn": "978-1-77738-721-1",
+      "borrow_date": "2026-01-11",
+      "due_date": "2026-01-25",
+      "return_date": null
+    },
+    {
+      "member_id": "M0028",
+      "isbn": "978-1-127-48467-6",
+      "borrow_date": "2026-01-11",
+      "due_date": "2026-01-25",
+      "return_date": null
+    },
+    {
+      "member_id": "M0031",
+      "isbn": "978-0-18-244935-4",
+      "borrow_date": "2026-01-12",
+      "due_date": "2026-02-09",
+      "return_date": "2026-02-08"
+    },
+    {
+      "member_id": "M0043",
+      "isbn": "978-0-564-13953-8",
+      "borrow_date": "2026-01-13",
+      "due_date": "2026-01-27",
+      "return_date": "2026-01-24"
+    },
+    {
+      "member_id": "M0045",
+      "isbn": "978-0-16-658760-7",
+      "borrow_date": "2026-01-14",
+      "due_date": "2026-01-28",
+      "return_date": "2026-02-02"
+    },
+    {
+      "member_id": "M0026",
+      "isbn": "978-1-4296-7175-0",
+      "borrow_date": "2026-01-14",
+      "due_date": "2026-01-28",
+      "return_date": "2026-02-19"
+    },
+    {
+      "member_id": "M0006",
+      "isbn": "978-1-143-45581-0",
+      "borrow_date": "2026-01-14",
+      "due_date": "2026-01-28",
+      "return_date": "2026-01-31"
+    },
+    {
+      "member_id": "M0033",
+      "isbn": "978-0-18-196001-0",
+      "borrow_date": "2026-01-14",
+      "due_date": "2026-01-28",
+      "return_date": null
+    },
+    {
+      "member_id": "M0030",
+      "isbn": "978-1-342-16073-7",
+      "borrow_date": "2026-01-16",
+      "due_date": "2026-01-30",
+      "return_date": "2026-01-20"
+    },
+    {
+      "member_id": "M0024",
+      "isbn": "978-1-9770-3482-3",
+      "borrow_date": "2026-01-17",
+      "due_date": "2026-01-31",
+      "return_date": "2026-02-18"
+    },
+    {
+      "member_id": "M0049",
+      "isbn": "978-1-376-72423-3",
+      "borrow_date": "2026-01-18",
+      "due_date": "2026-02-01",
+      "return_date": "2026-02-01"
+    },
+    {
+      "member_id": "M0029",
+      "isbn": "978-1-117-24005-3",
+      "borrow_date": "2026-01-18",
+      "due_date": "2026-02-01",
+      "return_date": "2026-02-19"
+    },
+    {
+      "member_id": "M0041",
+      "isbn": "978-0-7996-5075-4",
+      "borrow_date": "2026-01-19",
+      "due_date": "2026-02-02",
+      "return_date": "2026-02-04"
+    },
+    {
+      "member_id": "M0020",
+      "isbn": "978-0-309-23271-5",
+      "borrow_date": "2026-01-20",
+      "due_date": "2026-02-03",
+      "return_date": "2026-01-21"
+    },
+    {
+      "member_id": "M0006",
+      "isbn": "978-0-7337-5433-3",
+      "borrow_date": "2026-01-20",
+      "due_date": "2026-02-03",
+      "return_date": "2026-01-28"
+    },
+    {
+      "member_id": "M0008",
+      "isbn": "978-1-65840-449-5",
+      "borrow_date": "2026-01-21",
+      "due_date": "2026-02-04",
+      "return_date": "2026-01-31"
+    },
+    {
+      "member_id": "M0046",
+      "isbn": "978-0-8121-9136-3",
+      "borrow_date": "2026-01-21",
+      "due_date": "2026-02-04",
+      "return_date": "2026-02-23"
+    },
+    {
+      "member_id": "M0027",
+      "isbn": "978-1-79868-727-7",
+      "borrow_date": "2026-01-22",
+      "due_date": "2026-02-05",
+      "return_date": "2026-02-22"
+    },
+    {
+      "member_id": "M0036",
+      "isbn": "978-1-146-27048-9",
+      "borrow_date": "2026-01-22",
+      "due_date": "2026-02-19",
+      "return_date": "2026-02-16"
+    },
+    {
+      "member_id": "M0048",
+      "isbn": "978-1-101-22691-9",
+      "borrow_date": "2026-01-22",
+      "due_date": "2026-02-05",
+      "return_date": "2026-01-27"
+    },
+    {
+      "member_id": "M0027",
+      "isbn": "978-1-05-466889-7",
+      "borrow_date": "2026-01-23",
+      "due_date": "2026-02-06",
+      "return_date": "2026-02-25"
+    },
+    {
+      "member_id": "M0047",
+      "isbn": "978-0-287-08317-0",
+      "borrow_date": "2026-01-24",
+      "due_date": "2026-02-07",
+      "return_date": "2026-03-03"
+    },
+    {
+      "member_id": "M0043",
+      "isbn": "978-1-71434-558-8",
+      "borrow_date": "2026-01-26",
+      "due_date": "2026-02-09",
+      "return_date": "2026-02-05"
+    },
+    {
+      "member_id": "M0022",
+      "isbn": "978-0-309-23271-5",
+      "borrow_date": "2026-01-26",
+      "due_date": "2026-02-23",
+      "return_date": "2026-03-16"
+    },
+    {
+      "member_id": "M0016",
+      "isbn": "978-1-319-31491-0",
+      "borrow_date": "2026-01-27",
+      "due_date": "2026-02-24",
+      "return_date": "2026-02-21"
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-1-342-16073-7",
+      "borrow_date": "2026-01-27",
+      "due_date": "2026-02-24",
+      "return_date": "2026-01-30"
+    },
+    {
+      "member_id": "M0031",
+      "isbn": "978-0-19-693792-2",
+      "borrow_date": "2026-01-28",
+      "due_date": "2026-02-25",
+      "return_date": "2026-03-21"
+    },
+    {
+      "member_id": "M0043",
+      "isbn": "978-1-313-51823-9",
+      "borrow_date": "2026-01-28",
+      "due_date": "2026-02-11",
+      "return_date": "2026-02-07"
+    },
+    {
+      "member_id": "M0003",
+      "isbn": "978-0-13-267736-3",
+      "borrow_date": "2026-01-30",
+      "due_date": "2026-02-13",
+      "return_date": null
+    },
+    {
+      "member_id": "M0022",
+      "isbn": "978-0-15-098393-4",
+      "borrow_date": "2026-01-30",
+      "due_date": "2026-02-27",
+      "return_date": null
+    },
+    {
+      "member_id": "M0007",
+      "isbn": "978-0-86999-386-6",
+      "borrow_date": "2026-01-30",
+      "due_date": "2026-02-13",
+      "return_date": "2026-03-01"
+    },
+    {
+      "member_id": "M0010",
+      "isbn": "978-1-342-16073-7",
+      "borrow_date": "2026-01-31",
+      "due_date": "2026-02-14",
+      "return_date": null
+    },
+    {
+      "member_id": "M0005",
+      "isbn": "978-0-632-87083-7",
+      "borrow_date": "2026-01-31",
+      "due_date": "2026-02-14",
+      "return_date": "2026-02-17"
+    },
+    {
+      "member_id": "M0042",
+      "isbn": "978-1-70154-303-4",
+      "borrow_date": "2026-01-31",
+      "due_date": "2026-02-28",
+      "return_date": "2026-03-27"
+    },
+    {
+      "member_id": "M0025",
+      "isbn": "978-1-143-45581-0",
+      "borrow_date": "2026-01-31",
+      "due_date": "2026-02-14",
+      "return_date": "2026-03-13"
+    },
+    {
+      "member_id": "M0035",
+      "isbn": "978-0-341-31647-3",
+      "borrow_date": "2026-02-02",
+      "due_date": "2026-02-16",
+      "return_date": "2026-03-14"
+    },
+    {
+      "member_id": "M0041",
+      "isbn": "978-0-294-13186-4",
+      "borrow_date": "2026-02-02",
+      "due_date": "2026-02-16",
+      "return_date": null
+    },
+    {
+      "member_id": "M0048",
+      "isbn": "978-1-82489-638-3",
+      "borrow_date": "2026-02-02",
+      "due_date": "2026-02-16",
+      "return_date": null
+    },
+    {
+      "member_id": "M0021",
+      "isbn": "978-1-931034-13-5",
+      "borrow_date": "2026-02-02",
+      "due_date": "2026-02-16",
+      "return_date": "2026-02-21"
+    },
+    {
+      "member_id": "M0016",
+      "isbn": "978-0-86999-386-6",
+      "borrow_date": "2026-02-04",
+      "due_date": "2026-03-04",
+      "return_date": "2026-03-03"
+    },
+    {
+      "member_id": "M0012",
+      "isbn": "978-1-5107-9911-0",
+      "borrow_date": "2026-02-08",
+      "due_date": "2026-02-22",
+      "return_date": "2026-02-20"
+    },
+    {
+      "member_id": "M0032",
+      "isbn": "978-0-85067-165-0",
+      "borrow_date": "2026-02-08",
+      "due_date": "2026-03-08",
+      "return_date": "2026-02-18"
+    },
+    {
+      "member_id": "M0041",
+      "isbn": "978-0-338-72624-7",
+      "borrow_date": "2026-02-09",
+      "due_date": "2026-02-23",
+      "return_date": "2026-03-11"
+    },
+    {
+      "member_id": "M0001",
+      "isbn": "978-0-320-03791-7",
+      "borrow_date": "2026-02-09",
+      "due_date": "2026-03-09",
+      "return_date": "2026-04-08"
+    },
+    {
+      "member_id": "M0035",
+      "isbn": "978-1-893252-88-2",
+      "borrow_date": "2026-02-10",
+      "due_date": "2026-02-24",
+      "return_date": "2026-02-15"
+    },
+    {
+      "member_id": "M0020",
+      "isbn": "978-0-7182-2782-1",
+      "borrow_date": "2026-02-10",
+      "due_date": "2026-02-24",
+      "return_date": null
+    },
+    {
+      "member_id": "M0007",
+      "isbn": "978-0-7631-1656-9",
+      "borrow_date": "2026-02-11",
+      "due_date": "2026-02-25",
+      "return_date": "2026-03-08"
+    },
+    {
+      "member_id": "M0045",
+      "isbn": "978-0-8121-9136-3",
+      "borrow_date": "2026-02-12",
+      "due_date": "2026-02-26",
+      "return_date": null
+    },
+    {
+      "member_id": "M0043",
+      "isbn": "978-1-331-58692-0",
+      "borrow_date": "2026-02-12",
+      "due_date": "2026-02-26",
+      "return_date": "2026-03-02"
+    },
+    {
+      "member_id": "M0044",
+      "isbn": "978-1-09-859317-9",
+      "borrow_date": "2026-02-14",
+      "due_date": "2026-02-28",
+      "return_date": null
+    },
+    {
+      "member_id": "M0048",
+      "isbn": "978-0-16-658760-7",
+      "borrow_date": "2026-02-15",
+      "due_date": "2026-03-01",
+      "return_date": "2026-03-06"
+    },
+    {
+      "member_id": "M0023",
+      "isbn": "978-0-7337-5433-3",
+      "borrow_date": "2026-02-15",
+      "due_date": "2026-03-01",
+      "return_date": "2026-03-28"
+    },
+    {
+      "member_id": "M0017",
+      "isbn": "978-0-87026-217-3",
+      "borrow_date": "2026-02-16",
+      "due_date": "2026-03-02",
+      "return_date": "2026-03-31"
+    },
+    {
+      "member_id": "M0009",
+      "isbn": "978-0-436-34957-7",
+      "borrow_date": "2026-02-16",
+      "due_date": "2026-03-02",
+      "return_date": null
+    },
+    {
+      "member_id": "M0020",
+      "isbn": "978-1-61595-148-2",
+      "borrow_date": "2026-02-17",
+      "due_date": "2026-03-03",
+      "return_date": "2026-02-20"
+    },
+    {
+      "member_id": "M0006",
+      "isbn": "978-0-8121-9136-3",
+      "borrow_date": "2026-02-17",
+      "due_date": "2026-03-03",
+      "return_date": "2026-03-10"
+    },
+    {
+      "member_id": "M0012",
+      "isbn": "978-0-7182-2782-1",
+      "borrow_date": "2026-02-18",
+      "due_date": "2026-03-04",
+      "return_date": "2026-02-27"
+    },
+    {
+      "member_id": "M0024",
+      "isbn": "978-0-86999-386-6",
+      "borrow_date": "2026-02-19",
+      "due_date": "2026-03-05",
+      "return_date": null
+    },
+    {
+      "member_id": "M0011",
+      "isbn": "978-0-338-72624-7",
+      "borrow_date": "2026-02-19",
+      "due_date": "2026-03-05",
+      "return_date": null
+    },
+    {
+      "member_id": "M0022",
+      "isbn": "978-1-72423-884-9",
+      "borrow_date": "2026-02-19",
+      "due_date": "2026-03-19",
+      "return_date": null
+    },
+    {
+      "member_id": "M0026",
+      "isbn": "978-1-936183-24-1",
+      "borrow_date": "2026-02-20",
+      "due_date": "2026-03-06",
+      "return_date": "2026-03-16"
+    },
+    {
+      "member_id": "M0026",
+      "isbn": "978-0-433-21819-7",
+      "borrow_date": "2026-02-21",
+      "due_date": "2026-03-07",
+      "return_date": "2026-03-10"
+    },
+    {
+      "member_id": "M0030",
+      "isbn": "978-0-10-033092-4",
+      "borrow_date": "2026-02-23",
+      "due_date": "2026-03-09",
+      "return_date": "2026-04-08"
+    },
+    {
+      "member_id": "M0017",
+      "isbn": "978-0-85067-165-0",
+      "borrow_date": "2026-02-24",
+      "due_date": "2026-03-10",
+      "return_date": null
+    },
+    {
+      "member_id": "M0024",
+      "isbn": "978-0-564-13953-8",
+      "borrow_date": "2026-02-24",
+      "due_date": "2026-03-10",
+      "return_date": "2026-04-09"
+    },
+    {
+      "member_id": "M0036",
+      "isbn": "978-1-107-99118-7",
+      "borrow_date": "2026-02-24",
+      "due_date": "2026-03-24",
+      "return_date": "2026-04-05"
+    },
+    {
+      "member_id": "M0030",
+      "isbn": "978-1-117-24005-3",
+      "borrow_date": "2026-02-25",
+      "due_date": "2026-03-11",
+      "return_date": "2026-03-17"
+    },
+    {
+      "member_id": "M0008",
+      "isbn": "978-1-101-22691-9",
+      "borrow_date": "2026-02-25",
+      "due_date": "2026-03-11",
+      "return_date": null
+    },
+    {
+      "member_id": "M0016",
+      "isbn": "978-1-375-56464-9",
+      "borrow_date": "2026-02-26",
+      "due_date": "2026-03-26",
+      "return_date": "2026-03-07"
+    },
+    {
+      "member_id": "M0024",
+      "isbn": "978-1-109-47775-7",
+      "borrow_date": "2026-02-26",
+      "due_date": "2026-03-12",
+      "return_date": "2026-04-02"
+    },
+    {
+      "member_id": "M0032",
+      "isbn": "978-0-545-16808-3",
+      "borrow_date": "2026-02-26",
+      "due_date": "2026-03-26",
+      "return_date": null
+    },
+    {
+      "member_id": "M0018",
+      "isbn": "978-0-341-31647-3",
+      "borrow_date": "2026-02-27",
+      "due_date": "2026-03-13",
+      "return_date": "2026-03-23"
+    },
+    {
+      "member_id": "M0044",
+      "isbn": "978-0-10-033092-4",
+      "borrow_date": "2026-02-27",
+      "due_date": "2026-03-13",
+      "return_date": null
+    },
+    {
+      "member_id": "M0018",
+      "isbn": "978-1-242-78680-8",
+      "borrow_date": "2026-02-28",
+      "due_date": "2026-03-14",
+      "return_date": null
+    },
+    {
+      "member_id": "M0030",
+      "isbn": "978-1-82489-638-3",
+      "borrow_date": "2026-03-01",
+      "due_date": "2026-03-15",
+      "return_date": "2026-04-13"
+    },
+    {
+      "member_id": "M0014",
+      "isbn": "978-0-226-91669-9",
+      "borrow_date": "2026-03-03",
+      "due_date": "2026-03-17",
+      "return_date": "2026-04-08"
+    },
+    {
+      "member_id": "M0014",
+      "isbn": "978-1-86850-142-7",
+      "borrow_date": "2026-03-03",
+      "due_date": "2026-03-17",
+      "return_date": "2026-03-25"
+    },
+    {
+      "member_id": "M0018",
+      "isbn": "978-1-146-27048-9",
+      "borrow_date": "2026-03-03",
+      "due_date": "2026-03-17",
+      "return_date": "2026-03-12"
+    },
+    {
+      "member_id": "M0012",
+      "isbn": "978-1-72423-884-9",
+      "borrow_date": "2026-03-03",
+      "due_date": "2026-03-17",
+      "return_date": null
+    },
+    {
+      "member_id": "M0038",
+      "isbn": "978-1-107-99118-7",
+      "borrow_date": "2026-03-04",
+      "due_date": "2026-03-18",
+      "return_date": "2026-03-06"
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-1-4005-2427-3",
+      "borrow_date": "2026-03-04",
+      "due_date": "2026-04-01",
+      "return_date": "2026-04-06"
+    },
+    {
+      "member_id": "M0015",
+      "isbn": "978-0-545-16808-3",
+      "borrow_date": "2026-03-04",
+      "due_date": "2026-04-01",
+      "return_date": "2026-03-07"
+    },
+    {
+      "member_id": "M0043",
+      "isbn": "978-1-71167-190-1",
+      "borrow_date": "2026-03-04",
+      "due_date": "2026-03-18",
+      "return_date": "2026-03-24"
+    },
+    {
+      "member_id": "M0046",
+      "isbn": "978-1-61595-148-2",
+      "borrow_date": "2026-03-05",
+      "due_date": "2026-03-19",
+      "return_date": null
+    },
+    {
+      "member_id": "M0021",
+      "isbn": "978-0-7996-5075-4",
+      "borrow_date": "2026-03-05",
+      "due_date": "2026-03-19",
+      "return_date": "2026-03-15"
+    },
+    {
+      "member_id": "M0036",
+      "isbn": "978-1-59464-743-7",
+      "borrow_date": "2026-03-06",
+      "due_date": "2026-04-03",
+      "return_date": "2026-03-27"
+    },
+    {
+      "member_id": "M0019",
+      "isbn": "978-1-77387-214-8",
+      "borrow_date": "2026-03-06",
+      "due_date": "2026-03-20",
+      "return_date": "2026-04-08"
+    },
+    {
+      "member_id": "M0008",
+      "isbn": "978-1-313-51823-9",
+      "borrow_date": "2026-03-06",
+      "due_date": "2026-03-20",
+      "return_date": null
+    },
+    {
+      "member_id": "M0036",
+      "isbn": "978-1-959440-64-2",
+      "borrow_date": "2026-03-07",
+      "due_date": "2026-04-04",
+      "return_date": "2026-05-02"
+    },
+    {
+      "member_id": "M0027",
+      "isbn": "978-1-05-466889-7",
+      "borrow_date": "2026-03-08",
+      "due_date": "2026-03-22",
+      "return_date": "2026-04-07"
+    },
+    {
+      "member_id": "M0021",
+      "isbn": "978-1-5075-2735-1",
+      "borrow_date": "2026-03-08",
+      "due_date": "2026-03-22",
+      "return_date": "2026-03-29"
+    },
+    {
+      "member_id": "M0005",
+      "isbn": "978-1-82489-638-3",
+      "borrow_date": "2026-03-09",
+      "due_date": "2026-03-23",
+      "return_date": "2026-03-15"
+    },
+    {
+      "member_id": "M0036",
+      "isbn": "978-1-936183-24-1",
+      "borrow_date": "2026-03-10",
+      "due_date": "2026-04-07",
+      "return_date": "2026-04-01"
+    },
+    {
+      "member_id": "M0027",
+      "isbn": "978-0-04-653755-5",
+      "borrow_date": "2026-03-11",
+      "due_date": "2026-03-25",
+      "return_date": null
+    },
+    {
+      "member_id": "M0004",
+      "isbn": "978-1-332-00379-2",
+      "borrow_date": "2026-03-11",
+      "due_date": "2026-03-25",
+      "return_date": "2026-04-19"
+    },
+    {
+      "member_id": "M0007",
+      "isbn": "978-1-319-31491-0",
+      "borrow_date": "2026-03-11",
+      "due_date": "2026-03-25",
+      "return_date": "2026-04-13"
+    },
+    {
+      "member_id": "M0043",
+      "isbn": "978-1-79868-727-7",
+      "borrow_date": "2026-03-12",
+      "due_date": "2026-03-26",
+      "return_date": null
+    },
+    {
+      "member_id": "M0049",
+      "isbn": "978-1-77738-721-1",
+      "borrow_date": "2026-03-12",
+      "due_date": "2026-03-26",
+      "return_date": "2026-04-18"
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-1-9770-3482-3",
+      "borrow_date": "2026-03-12",
+      "due_date": "2026-04-09",
+      "return_date": "2026-04-21"
+    },
+    {
+      "member_id": "M0036",
+      "isbn": "978-1-940781-61-7",
+      "borrow_date": "2026-03-13",
+      "due_date": "2026-04-10",
+      "return_date": null
+    },
+    {
+      "member_id": "M0049",
+      "isbn": "978-1-998543-53-3",
+      "borrow_date": "2026-03-13",
+      "due_date": "2026-03-27",
+      "return_date": "2026-04-04"
+    },
+    {
+      "member_id": "M0012",
+      "isbn": "978-1-146-27048-9",
+      "borrow_date": "2026-03-13",
+      "due_date": "2026-03-27",
+      "return_date": "2026-04-19"
+    },
+    {
+      "member_id": "M0014",
+      "isbn": "978-0-8059-8262-6",
+      "borrow_date": "2026-03-14",
+      "due_date": "2026-03-28",
+      "return_date": "2026-04-10"
+    },
+    {
+      "member_id": "M0021",
+      "isbn": "978-1-09-859317-9",
+      "borrow_date": "2026-03-14",
+      "due_date": "2026-03-28",
+      "return_date": "2026-04-20"
+    },
+    {
+      "member_id": "M0004",
+      "isbn": "978-0-219-13619-6",
+      "borrow_date": "2026-03-16",
+      "due_date": "2026-03-30",
+      "return_date": "2026-03-27"
+    },
+    {
+      "member_id": "M0006",
+      "isbn": "978-1-68723-430-8",
+      "borrow_date": "2026-03-17",
+      "due_date": "2026-03-31",
+      "return_date": "2026-04-15"
+    },
+    {
+      "member_id": "M0032",
+      "isbn": "978-0-7996-5075-4",
+      "borrow_date": "2026-03-17",
+      "due_date": "2026-04-14",
+      "return_date": "2026-04-15"
+    },
+    {
+      "member_id": "M0038",
+      "isbn": "978-1-71434-558-8",
+      "borrow_date": "2026-03-18",
+      "due_date": "2026-04-01",
+      "return_date": "2026-04-21"
+    },
+    {
+      "member_id": "M0026",
+      "isbn": "978-1-175-65512-7",
+      "borrow_date": "2026-03-18",
+      "due_date": "2026-04-01",
+      "return_date": "2026-03-22"
+    },
+    {
+      "member_id": "M0049",
+      "isbn": "978-0-338-72624-7",
+      "borrow_date": "2026-03-19",
+      "due_date": "2026-04-02",
+      "return_date": "2026-04-07"
+    },
+    {
+      "member_id": "M0025",
+      "isbn": "978-1-375-56464-9",
+      "borrow_date": "2026-03-19",
+      "due_date": "2026-04-02",
+      "return_date": "2026-04-03"
+    },
+    {
+      "member_id": "M0005",
+      "isbn": "978-1-331-58692-0",
+      "borrow_date": "2026-03-19",
+      "due_date": "2026-04-02",
+      "return_date": "2026-03-22"
+    },
+    {
+      "member_id": "M0026",
+      "isbn": "978-0-01-338908-8",
+      "borrow_date": "2026-03-20",
+      "due_date": "2026-04-03",
+      "return_date": "2026-04-10"
+    },
+    {
+      "member_id": "M0006",
+      "isbn": "978-1-69816-934-7",
+      "borrow_date": "2026-03-20",
+      "due_date": "2026-04-03",
+      "return_date": "2026-03-27"
+    },
+    {
+      "member_id": "M0038",
+      "isbn": "978-0-671-65726-0",
+      "borrow_date": "2026-03-20",
+      "due_date": "2026-04-03",
+      "return_date": "2026-04-23"
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-0-18-244935-4",
+      "borrow_date": "2026-03-21",
+      "due_date": "2026-04-18",
+      "return_date": "2026-04-13"
+    },
+    {
+      "member_id": "M0016",
+      "isbn": "978-0-564-13953-8",
+      "borrow_date": "2026-03-21",
+      "due_date": "2026-04-18",
+      "return_date": "2026-03-31"
+    },
+    {
+      "member_id": "M0005",
+      "isbn": "978-1-4278-4980-9",
+      "borrow_date": "2026-03-22",
+      "due_date": "2026-04-05",
+      "return_date": "2026-05-02"
+    },
+    {
+      "member_id": "M0004",
+      "isbn": "978-0-04-653755-5",
+      "borrow_date": "2026-03-24",
+      "due_date": "2026-04-07",
+      "return_date": "2026-04-26"
+    },
+    {
+      "member_id": "M0005",
+      "isbn": "978-1-65840-449-5",
+      "borrow_date": "2026-03-25",
+      "due_date": "2026-04-08",
+      "return_date": "2026-03-31"
+    },
+    {
+      "member_id": "M0013",
+      "isbn": "978-1-107-99118-7",
+      "borrow_date": "2026-03-25",
+      "due_date": "2026-04-22",
+      "return_date": "2026-05-03"
+    },
+    {
+      "member_id": "M0006",
+      "isbn": "978-1-69096-705-7",
+      "borrow_date": "2026-03-25",
+      "due_date": "2026-04-08",
+      "return_date": "2026-05-06"
+    },
+    {
+      "member_id": "M0016",
+      "isbn": "978-0-19-693792-2",
+      "borrow_date": "2026-03-26",
+      "due_date": "2026-04-23",
+      "return_date": null
+    },
+    {
+      "member_id": "M0034",
+      "isbn": "978-1-71167-190-1",
+      "borrow_date": "2026-03-28",
+      "due_date": "2026-04-11",
+      "return_date": "2026-05-07"
+    },
+    {
+      "member_id": "M0025",
+      "isbn": "978-1-342-16073-7",
+      "borrow_date": "2026-03-28",
+      "due_date": "2026-04-11",
+      "return_date": "2026-04-19"
+    },
+    {
+      "member_id": "M0005",
+      "isbn": "978-0-7849-8084-2",
+      "borrow_date": "2026-03-28",
+      "due_date": "2026-04-11",
+      "return_date": "2026-04-04"
+    },
+    {
+      "member_id": "M0023",
+      "isbn": "978-1-998543-53-3",
+      "borrow_date": "2026-03-29",
+      "due_date": "2026-04-12",
+      "return_date": "2026-05-10"
+    },
+    {
+      "member_id": "M0006",
+      "isbn": "978-1-65840-449-5",
+      "borrow_date": "2026-03-29",
+      "due_date": "2026-04-12",
+      "return_date": "2026-05-11"
+    },
+    {
+      "member_id": "M0035",
+      "isbn": "978-0-02-499471-4",
+      "borrow_date": "2026-03-29",
+      "due_date": "2026-04-12",
+      "return_date": "2026-05-02"
+    },
+    {
+      "member_id": "M0035",
+      "isbn": "978-0-7631-1656-9",
+      "borrow_date": "2026-03-30",
+      "due_date": "2026-04-13",
+      "return_date": null
+    },
+    {
+      "member_id": "M0031",
+      "isbn": "978-1-242-78680-8",
+      "borrow_date": "2026-03-30",
+      "due_date": "2026-04-27",
+      "return_date": "2026-04-23"
+    },
+    {
+      "member_id": "M0034",
+      "isbn": "978-1-5414-5868-0",
+      "borrow_date": "2026-03-31",
+      "due_date": "2026-04-14",
+      "return_date": null
+    },
+    {
+      "member_id": "M0034",
+      "isbn": "978-0-651-33387-0",
+      "borrow_date": "2026-04-01",
+      "due_date": "2026-04-15",
+      "return_date": "2026-04-20"
+    },
+    {
+      "member_id": "M0016",
+      "isbn": "978-1-190-49663-7",
+      "borrow_date": "2026-04-01",
+      "due_date": "2026-04-29",
+      "return_date": "2026-04-07"
+    },
+    {
+      "member_id": "M0031",
+      "isbn": "978-1-117-24005-3",
+      "borrow_date": "2026-04-01",
+      "due_date": "2026-04-29",
+      "return_date": "2026-05-25"
+    },
+    {
+      "member_id": "M0016",
+      "isbn": "978-0-287-08317-0",
+      "borrow_date": "2026-04-03",
+      "due_date": "2026-05-01",
+      "return_date": "2026-04-11"
+    },
+    {
+      "member_id": "M0005",
+      "isbn": "978-0-86999-386-6",
+      "borrow_date": "2026-04-03",
+      "due_date": "2026-04-17",
+      "return_date": "2026-05-08"
+    },
+    {
+      "member_id": "M0031",
+      "isbn": "978-0-276-48350-9",
+      "borrow_date": "2026-04-05",
+      "due_date": "2026-05-03",
+      "return_date": "2026-05-16"
+    },
+    {
+      "member_id": "M0023",
+      "isbn": "978-0-226-91669-9",
+      "borrow_date": "2026-04-05",
+      "due_date": "2026-04-19",
+      "return_date": "2026-04-28"
+    },
+    {
+      "member_id": "M0023",
+      "isbn": "978-0-341-23281-0",
+      "borrow_date": "2026-04-05",
+      "due_date": "2026-04-19",
+      "return_date": null
+    },
+    {
+      "member_id": "M0031",
+      "isbn": "978-0-338-72624-7",
+      "borrow_date": "2026-04-07",
+      "due_date": "2026-05-05",
+      "return_date": "2026-04-10"
+    },
+    {
+      "member_id": "M0025",
+      "isbn": "978-1-05-466889-7",
+      "borrow_date": "2026-04-08",
+      "due_date": "2026-04-22",
+      "return_date": "2026-04-20"
+    },
+    {
+      "member_id": "M0019",
+      "isbn": "978-1-107-99118-7",
+      "borrow_date": "2026-04-08",
+      "due_date": "2026-04-22",
+      "return_date": "2026-04-15"
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-1-65840-449-5",
+      "borrow_date": "2026-04-08",
+      "due_date": "2026-05-06",
+      "return_date": "2026-05-02"
+    },
+    {
+      "member_id": "M0025",
+      "isbn": "978-1-936183-24-1",
+      "borrow_date": "2026-04-08",
+      "due_date": "2026-04-22",
+      "return_date": "2026-04-16"
+    },
+    {
+      "member_id": "M0013",
+      "isbn": "978-0-651-33387-0",
+      "borrow_date": "2026-04-08",
+      "due_date": "2026-05-06",
+      "return_date": null
+    },
+    {
+      "member_id": "M0035",
+      "isbn": "978-0-8121-9136-3",
+      "borrow_date": "2026-04-10",
+      "due_date": "2026-04-24",
+      "return_date": null
+    },
+    {
+      "member_id": "M0031",
+      "isbn": "978-0-86999-386-6",
+      "borrow_date": "2026-04-10",
+      "due_date": "2026-05-08",
+      "return_date": "2026-05-07"
+    },
+    {
+      "member_id": "M0014",
+      "isbn": "978-1-5125-6746-5",
+      "borrow_date": "2026-04-12",
+      "due_date": "2026-04-26",
+      "return_date": "2026-05-19"
+    },
+    {
+      "member_id": "M0031",
+      "isbn": "978-0-406-08835-2",
+      "borrow_date": "2026-04-13",
+      "due_date": "2026-05-11",
+      "return_date": null
+    },
+    {
+      "member_id": "M0026",
+      "isbn": "978-0-287-08317-0",
+      "borrow_date": "2026-04-14",
+      "due_date": "2026-04-28",
+      "return_date": "2026-05-14"
+    },
+    {
+      "member_id": "M0031",
+      "isbn": "978-0-320-03791-7",
+      "borrow_date": "2026-04-14",
+      "due_date": "2026-05-12",
+      "return_date": "2026-04-28"
+    },
+    {
+      "member_id": "M0047",
+      "isbn": "978-0-18-244935-4",
+      "borrow_date": "2026-04-15",
+      "due_date": "2026-04-29",
+      "return_date": "2026-05-11"
+    },
+    {
+      "member_id": "M0030",
+      "isbn": "978-0-651-33387-0",
+      "borrow_date": "2026-04-15",
+      "due_date": "2026-04-29",
+      "return_date": "2026-05-03"
+    },
+    {
+      "member_id": "M0030",
+      "isbn": "978-0-16-658760-7",
+      "borrow_date": "2026-04-17",
+      "due_date": "2026-05-01",
+      "return_date": "2026-05-07"
+    },
+    {
+      "member_id": "M0016",
+      "isbn": "978-0-315-09839-8",
+      "borrow_date": "2026-04-18",
+      "due_date": "2026-05-16",
+      "return_date": "2026-05-26"
+    },
+    {
+      "member_id": "M0007",
+      "isbn": "978-1-69816-934-7",
+      "borrow_date": "2026-04-18",
+      "due_date": "2026-05-02",
+      "return_date": null
+    },
+    {
+      "member_id": "M0047",
+      "isbn": "978-1-4005-2427-3",
+      "borrow_date": "2026-04-18",
+      "due_date": "2026-05-02",
+      "return_date": "2026-05-14"
+    },
+    {
+      "member_id": "M0026",
+      "isbn": "978-1-376-72423-3",
+      "borrow_date": "2026-04-19",
+      "due_date": "2026-05-03",
+      "return_date": "2026-05-26"
+    },
+    {
+      "member_id": "M0019",
+      "isbn": "978-1-5146-2704-4",
+      "borrow_date": "2026-04-20",
+      "due_date": "2026-05-04",
+      "return_date": "2026-05-15"
+    },
+    {
+      "member_id": "M0049",
+      "isbn": "978-0-309-23271-5",
+      "borrow_date": "2026-04-20",
+      "due_date": "2026-05-04",
+      "return_date": null
+    },
+    {
+      "member_id": "M0040",
+      "isbn": "978-0-651-33387-0",
+      "borrow_date": "2026-04-20",
+      "due_date": "2026-05-04",
+      "return_date": null
+    },
+    {
+      "member_id": "M0026",
+      "isbn": "978-0-10-033092-4",
+      "borrow_date": "2026-04-21",
+      "due_date": "2026-05-05",
+      "return_date": "2026-05-13"
+    },
+    {
+      "member_id": "M0030",
+      "isbn": "978-0-219-13619-6",
+      "borrow_date": "2026-04-22",
+      "due_date": "2026-05-06",
+      "return_date": null
+    },
+    {
+      "member_id": "M0040",
+      "isbn": "978-1-143-45581-0",
+      "borrow_date": "2026-04-22",
+      "due_date": "2026-05-06",
+      "return_date": "2026-05-03"
+    },
+    {
+      "member_id": "M0031",
+      "isbn": "978-0-01-338908-8",
+      "borrow_date": "2026-04-22",
+      "due_date": "2026-05-20",
+      "return_date": "2026-05-16"
+    },
+    {
+      "member_id": "M0038",
+      "isbn": "978-1-998543-53-3",
+      "borrow_date": "2026-04-23",
+      "due_date": "2026-05-07",
+      "return_date": "2026-06-03"
+    },
+    {
+      "member_id": "M0031",
+      "isbn": "978-0-326-77360-4",
+      "borrow_date": "2026-04-24",
+      "due_date": "2026-05-22",
+      "return_date": "2026-06-05"
+    },
+    {
+      "member_id": "M0038",
+      "isbn": "978-1-79868-727-7",
+      "borrow_date": "2026-04-25",
+      "due_date": "2026-05-09",
+      "return_date": "2026-05-06"
+    },
+    {
+      "member_id": "M0047",
+      "isbn": "978-1-9770-3482-3",
+      "borrow_date": "2026-04-26",
+      "due_date": "2026-05-10",
+      "return_date": "2026-05-21"
+    },
+    {
+      "member_id": "M0014",
+      "isbn": "978-1-342-16073-7",
+      "borrow_date": "2026-04-26",
+      "due_date": "2026-05-10",
+      "return_date": "2026-05-29"
+    },
+    {
+      "member_id": "M0021",
+      "isbn": "978-1-4278-4980-9",
+      "borrow_date": "2026-04-26",
+      "due_date": "2026-05-10",
+      "return_date": null
+    },
+    {
+      "member_id": "M0040",
+      "isbn": "978-1-79868-727-7",
+      "borrow_date": "2026-04-27",
+      "due_date": "2026-05-11",
+      "return_date": null
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-1-146-27048-9",
+      "borrow_date": "2026-04-27",
+      "due_date": "2026-05-25",
+      "return_date": "2026-05-16"
+    },
+    {
+      "member_id": "M0007",
+      "isbn": "978-0-545-16808-3",
+      "borrow_date": "2026-04-28",
+      "due_date": "2026-05-12",
+      "return_date": "2026-06-05"
+    },
+    {
+      "member_id": "M0004",
+      "isbn": "978-1-109-47775-7",
+      "borrow_date": "2026-04-29",
+      "due_date": "2026-05-13",
+      "return_date": "2026-06-02"
+    },
+    {
+      "member_id": "M0049",
+      "isbn": "978-1-332-00379-2",
+      "borrow_date": "2026-04-29",
+      "due_date": "2026-05-13",
+      "return_date": "2026-05-20"
+    },
+    {
+      "member_id": "M0004",
+      "isbn": "978-1-5125-6746-5",
+      "borrow_date": "2026-04-30",
+      "due_date": "2026-05-14",
+      "return_date": "2026-05-06"
+    },
+    {
+      "member_id": "M0015",
+      "isbn": "978-1-375-56464-9",
+      "borrow_date": "2026-04-30",
+      "due_date": "2026-05-28",
+      "return_date": "2026-06-17"
+    },
+    {
+      "member_id": "M0019",
+      "isbn": "978-0-9912419-0-3",
+      "borrow_date": "2026-05-01",
+      "due_date": "2026-05-15",
+      "return_date": "2026-06-14"
+    },
+    {
+      "member_id": "M0021",
+      "isbn": "978-1-82489-638-3",
+      "borrow_date": "2026-05-01",
+      "due_date": "2026-05-15",
+      "return_date": "2026-05-27"
+    },
+    {
+      "member_id": "M0049",
+      "isbn": "978-1-68723-430-8",
+      "borrow_date": "2026-05-02",
+      "due_date": "2026-05-16",
+      "return_date": "2026-05-24"
+    },
+    {
+      "member_id": "M0015",
+      "isbn": "978-0-7337-5433-3",
+      "borrow_date": "2026-05-02",
+      "due_date": "2026-05-30",
+      "return_date": "2026-05-11"
+    },
+    {
+      "member_id": "M0004",
+      "isbn": "978-0-309-23271-5",
+      "borrow_date": "2026-05-02",
+      "due_date": "2026-05-16",
+      "return_date": "2026-06-04"
+    },
+    {
+      "member_id": "M0038",
+      "isbn": "978-1-71434-558-8",
+      "borrow_date": "2026-05-03",
+      "due_date": "2026-05-17",
+      "return_date": null
+    },
+    {
+      "member_id": "M0025",
+      "isbn": "978-1-70154-303-4",
+      "borrow_date": "2026-05-03",
+      "due_date": "2026-05-17",
+      "return_date": null
+    },
+    {
+      "member_id": "M0001",
+      "isbn": "978-0-13-990490-5",
+      "borrow_date": "2026-05-04",
+      "due_date": "2026-06-01",
+      "return_date": null
+    },
+    {
+      "member_id": "M0025",
+      "isbn": "978-1-86850-142-7",
+      "borrow_date": "2026-05-04",
+      "due_date": "2026-05-18",
+      "return_date": "2026-05-20"
+    },
+    {
+      "member_id": "M0013",
+      "isbn": "978-1-959440-64-2",
+      "borrow_date": "2026-05-05",
+      "due_date": "2026-06-02",
+      "return_date": "2026-06-23"
+    },
+    {
+      "member_id": "M0015",
+      "isbn": "978-0-394-21047-6",
+      "borrow_date": "2026-05-05",
+      "due_date": "2026-06-02",
+      "return_date": "2026-06-11"
+    },
+    {
+      "member_id": "M0004",
+      "isbn": "978-1-936183-24-1",
+      "borrow_date": "2026-05-06",
+      "due_date": "2026-05-20",
+      "return_date": null
+    },
+    {
+      "member_id": "M0025",
+      "isbn": "978-0-87026-217-3",
+      "borrow_date": "2026-05-06",
+      "due_date": "2026-05-20",
+      "return_date": "2026-06-14"
+    },
+    {
+      "member_id": "M0013",
+      "isbn": "978-0-02-499471-4",
+      "borrow_date": "2026-05-06",
+      "due_date": "2026-06-03",
+      "return_date": "2026-05-14"
+    },
+    {
+      "member_id": "M0021",
+      "isbn": "978-1-09-859317-9",
+      "borrow_date": "2026-05-06",
+      "due_date": "2026-05-20",
+      "return_date": "2026-05-25"
+    },
+    {
+      "member_id": "M0013",
+      "isbn": "978-0-7849-8084-2",
+      "borrow_date": "2026-05-06",
+      "due_date": "2026-06-03",
+      "return_date": "2026-05-21"
+    },
+    {
+      "member_id": "M0015",
+      "isbn": "978-0-226-91669-9",
+      "borrow_date": "2026-05-07",
+      "due_date": "2026-06-04",
+      "return_date": "2026-06-22"
+    },
+    {
+      "member_id": "M0006",
+      "isbn": "978-0-10-033092-4",
+      "borrow_date": "2026-05-13",
+      "due_date": "2026-05-27",
+      "return_date": "2026-06-08"
+    },
+    {
+      "member_id": "M0015",
+      "isbn": "978-0-287-08317-0",
+      "borrow_date": "2026-05-14",
+      "due_date": "2026-06-11",
+      "return_date": null
+    },
+    {
+      "member_id": "M0006",
+      "isbn": "978-1-313-51823-9",
+      "borrow_date": "2026-05-14",
+      "due_date": "2026-05-28",
+      "return_date": "2026-06-25"
+    },
+    {
+      "member_id": "M0006",
+      "isbn": "978-0-671-65726-0",
+      "borrow_date": "2026-05-15",
+      "due_date": "2026-05-29",
+      "return_date": "2026-06-09"
+    },
+    {
+      "member_id": "M0005",
+      "isbn": "978-1-05-466889-7",
+      "borrow_date": "2026-05-17",
+      "due_date": "2026-05-31",
+      "return_date": "2026-06-25"
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-1-107-99118-7",
+      "borrow_date": "2026-05-17",
+      "due_date": "2026-06-14",
+      "return_date": "2026-05-19"
+    },
+    {
+      "member_id": "M0015",
+      "isbn": "978-0-04-653755-5",
+      "borrow_date": "2026-05-17",
+      "due_date": "2026-06-14",
+      "return_date": null
+    },
+    {
+      "member_id": "M0005",
+      "isbn": "978-1-70154-303-4",
+      "borrow_date": "2026-05-18",
+      "due_date": "2026-06-01",
+      "return_date": "2026-06-05"
+    },
+    {
+      "member_id": "M0005",
+      "isbn": "978-1-5107-9911-0",
+      "borrow_date": "2026-05-18",
+      "due_date": "2026-06-01",
+      "return_date": "2026-06-15"
+    },
+    {
+      "member_id": "M0001",
+      "isbn": "978-1-331-58692-0",
+      "borrow_date": "2026-05-19",
+      "due_date": "2026-06-16",
+      "return_date": null
+    },
+    {
+      "member_id": "M0047",
+      "isbn": "978-0-320-03791-7",
+      "borrow_date": "2026-05-21",
+      "due_date": "2026-06-04",
+      "return_date": "2026-06-04"
+    },
+    {
+      "member_id": "M0015",
+      "isbn": "978-0-7346-7065-6",
+      "borrow_date": "2026-05-22",
+      "due_date": "2026-06-19",
+      "return_date": null
+    },
+    {
+      "member_id": "M0047",
+      "isbn": "978-1-146-27048-9",
+      "borrow_date": "2026-05-22",
+      "due_date": "2026-06-05",
+      "return_date": "2026-06-14"
+    },
+    {
+      "member_id": "M0015",
+      "isbn": "978-0-8121-9136-3",
+      "borrow_date": "2026-05-25",
+      "due_date": "2026-06-22",
+      "return_date": "2026-05-28"
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-0-16-658760-7",
+      "borrow_date": "2026-05-25",
+      "due_date": "2026-06-22",
+      "return_date": "2026-06-30"
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-0-394-21047-6",
+      "borrow_date": "2026-05-26",
+      "due_date": "2026-06-23",
+      "return_date": "2026-06-01"
+    },
+    {
+      "member_id": "M0001",
+      "isbn": "978-1-5075-2735-1",
+      "borrow_date": "2026-05-26",
+      "due_date": "2026-06-23",
+      "return_date": null
+    },
+    {
+      "member_id": "M0047",
+      "isbn": "978-1-117-24005-3",
+      "borrow_date": "2026-05-27",
+      "due_date": "2026-06-10",
+      "return_date": "2026-06-11"
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-0-13-990490-5",
+      "borrow_date": "2026-05-28",
+      "due_date": "2026-06-25",
+      "return_date": null
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-1-964990-91-0",
+      "borrow_date": "2026-05-28",
+      "due_date": "2026-06-25",
+      "return_date": null
+    },
+    {
+      "member_id": "M0014",
+      "isbn": "978-1-71167-190-1",
+      "borrow_date": "2026-05-29",
+      "due_date": "2026-06-12",
+      "return_date": null
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-1-5146-2704-4",
+      "borrow_date": "2026-05-29",
+      "due_date": "2026-06-26",
+      "return_date": "2026-05-31"
+    },
+    {
+      "member_id": "M0014",
+      "isbn": "978-0-276-48350-9",
+      "borrow_date": "2026-05-31",
+      "due_date": "2026-06-14",
+      "return_date": null
+    },
+    {
+      "member_id": "M0026",
+      "isbn": "978-1-69096-705-7",
+      "borrow_date": "2026-05-31",
+      "due_date": "2026-06-14",
+      "return_date": "2026-06-19"
+    },
+    {
+      "member_id": "M0001",
+      "isbn": "978-1-893252-88-2",
+      "borrow_date": "2026-06-01",
+      "due_date": "2026-06-29",
+      "return_date": null
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-1-68723-430-8",
+      "borrow_date": "2026-06-01",
+      "due_date": "2026-06-29",
+      "return_date": null
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-1-940781-61-7",
+      "borrow_date": "2026-06-02",
+      "due_date": "2026-06-30",
+      "return_date": null
+    },
+    {
+      "member_id": "M0026",
+      "isbn": "978-0-226-91669-9",
+      "borrow_date": "2026-06-02",
+      "due_date": "2026-06-16",
+      "return_date": null
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-1-998543-53-3",
+      "borrow_date": "2026-06-03",
+      "due_date": "2026-07-01",
+      "return_date": "2026-06-24"
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-1-09-859317-9",
+      "borrow_date": "2026-06-04",
+      "due_date": "2026-07-02",
+      "return_date": "2026-06-17"
+    },
+    {
+      "member_id": "M0014",
+      "isbn": "978-0-86999-386-6",
+      "borrow_date": "2026-06-05",
+      "due_date": "2026-06-19",
+      "return_date": "2026-06-21"
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-1-5125-6746-5",
+      "borrow_date": "2026-06-05",
+      "due_date": "2026-07-03",
+      "return_date": null
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-0-7337-5433-3",
+      "borrow_date": "2026-06-06",
+      "due_date": "2026-07-04",
+      "return_date": "2026-06-15"
+    },
+    {
+      "member_id": "M0026",
+      "isbn": "978-0-10-033092-4",
+      "borrow_date": "2026-06-07",
+      "due_date": "2026-06-21",
+      "return_date": null
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-1-77738-721-1",
+      "borrow_date": "2026-06-08",
+      "due_date": "2026-07-06",
+      "return_date": null
+    },
+    {
+      "member_id": "M0047",
+      "isbn": "978-1-936183-24-1",
+      "borrow_date": "2026-06-19",
+      "due_date": "2026-07-03",
+      "return_date": null
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-1-70154-303-4",
+      "borrow_date": "2026-06-19",
+      "due_date": "2026-07-17",
+      "return_date": null
+    },
+    {
+      "member_id": "M0050",
+      "isbn": "978-1-82489-638-3",
+      "borrow_date": "2026-06-21",
+      "due_date": "2026-07-19",
+      "return_date": "2026-06-30"
+    },
+    {
+      "member_id": "M0047",
+      "isbn": "978-0-10-033092-4",
+      "borrow_date": "2026-06-21",
+      "due_date": "2026-07-05",
+      "return_date": null
+    },
+    {
+      "member_id": "M0047",
+      "isbn": "978-0-01-338908-8",
+      "borrow_date": "2026-06-23",
+      "due_date": "2026-07-07",
+      "return_date": null
+    },
+    {
+      "member_id": "M0019",
+      "isbn": "978-1-893252-88-2",
+      "borrow_date": "2026-06-25",
+      "due_date": "2026-07-09",
+      "return_date": "2026-06-28"
+    },
+    {
+      "member_id": "M0006",
+      "isbn": "978-1-09-859317-9",
+      "borrow_date": "2026-06-25",
+      "due_date": "2026-07-09",
+      "return_date": null
+    },
+    {
+      "member_id": "M0019",
+      "isbn": "978-0-326-77360-4",
+      "borrow_date": "2026-06-26",
+      "due_date": "2026-07-10",
+      "return_date": null
+    },
+    {
+      "member_id": "M0019",
+      "isbn": "978-1-4005-2427-3",
+      "borrow_date": "2026-06-26",
+      "due_date": "2026-07-10",
+      "return_date": null
+    },
+    {
+      "member_id": "M0006",
+      "isbn": "978-0-10-033092-4",
+      "borrow_date": "2026-06-26",
+      "due_date": "2026-07-10",
+      "return_date": null
+    },
+    {
+      "member_id": "M0006",
+      "isbn": "978-0-7996-5075-4",
+      "borrow_date": "2026-06-28",
+      "due_date": "2026-07-12",
+      "return_date": null
+    }
+  ]
+}
