@@ -15,6 +15,7 @@ simulated loan history) and, more importantly, in how it is checked.
 |---|---|---|
 | Validity | **Replay oracle**: every record goes through the real validators and every loan through the real borrow/return rules, in date order. Rejections are counted, not ignored. | `datagen/loader.py`, `quality.check_validity` |
 | Can the validity check fail? | Run a generator that ignores one rule (`--naive`) and see whether the oracle notices. | `test_validity_check_detects_the_naive_generator` |
+| Rejected requests | Faker-based scenarios whose steps must succeed or fail with a given error code (expected results from `spec.py`); one expected result is changed on purpose to show the check can fail. | `datagen/scenarios.py`, `tests/data/test_scenarios.py` |
 | Variety | unique titles/authors, share of Turkish letters, year and length ranges, member types, open vs returned loans | `quality.check_variety` |
 | Privacy | e-mail domains, duplicates, extra personal fields | `quality.check_privacy` |
 | Usefulness | boundary targets reached; interesting states reached; defects found; mutants killed | `quality.check_boundaries`, `check_interesting_states`, `tools/mutation_check.py` |
@@ -81,20 +82,28 @@ with real contact data.
    generator, the edge cases and the data tests imported the limits (`MAX_FEE`, `LOAN_DAYS`, `MIN_YEAR` …)
    from the code under test. The mutation check showed the problem:
 
-   Table 2 – Mutants killed (14 mutants, `tools/mutation_check.py`)
+   Table 2 – Mutants killed (`tools/mutation_check.py`)
 
-   | Test group | First version | After `datagen/spec.py` |
-   |---|---|---|
-   | Hand-written (unit + API + e2e) | 14 / 14 | 14 / 14 |
-   | Synthetic data tests only | **7 / 14** | **11 / 14** |
+   | Test group | First version (M1–M14) | After `spec.py` (M1–M14) | After `scenarios.py` (M1–M14) | Unseen mutants M15–M20 |
+   |---|---|---|---|---|
+   | Hand-written (unit + API + e2e) | 14 / 14 | 14 / 14 | 14 / 14 | 6 / 6 |
+   | Synthetic data tests only | **7 / 14** | **11 / 14** | **14 / 14** | **5 / 6** |
 
    Example: mutant M1 changes the fee cap from 50 to 60 TL. The data test computed the expected fee
    with the same (now wrong) function, so it passed. Fix: the requirement numbers are typed again by
    hand in `datagen/spec.py`, so the oracle is independent of the code.
-3. **Still 3 mutants survive the data tests** (`reports/mutation_results.md`): M3 (student limit 3→4),
-   M13 (limit check `<` → `<=`) and M7 (two renewals allowed). The generator only produces loans that
-   *should* succeed, so the system never sees a 4th loan for a student, and it never produces renewals.
-   The hand-written tests kill all three.
+3. **Only "happy" data at first.** After the `spec.py` fix, 3 mutants still survived the data tests:
+   M3 (student limit 3→4), M13 (limit check `<` → `<=`) and M7 (two renewals allowed). The history
+   generator only produces loans that *should* succeed, so the system never saw a 4th loan of a student
+   and never a renewal. I added `datagen/scenarios.py`: eight Faker-based scenario templates (loan limit,
+   overdue blocks borrowing, no copy left, renew twice, renew overdue, return twice, late-fee boundaries,
+   inactive member), each with the expected result of every step taken from `spec.py`. 48 scenarios
+   (seeds 42 and 7) pass, and the data tests now kill 14 of 14.
+   **Caveat:** I designed these scenarios knowing which mutants survived, so 14/14 on the same mutants is
+   optimistic. To check this, I wrote six new mutants (M15–M20) only after the scenarios were finished.
+   The data tests killed 5 of them. The survivor, M18 (duplicate e-mail check becomes case-sensitive),
+   is not visible because the generator, for privacy, never repeats an e-mail address, so the duplicate
+   rule R2.4 is never exercised by synthetic data. The hand-written tests kill all 20 mutants.
 4. **"Valid" does not mean "realistic".** All records pass validation, but 14.7 % of the generated names
    start with a title such as `Öğr.`, `Arş. Gör.`, `Dr.`, `Av.` or `Bayan`, and one Faker name was
    `Emine. İhsanoğlu` (a dot after a first name). Faker has no book-title provider, so titles are Latin

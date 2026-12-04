@@ -85,6 +85,10 @@ All 5 valid transitions and 5 invalid ones are covered. The e2e test
 `tests/e2e/test_library_journeys.py::test_journey_borrow_renew_return_late_then_borrow_again` walks the
 path ACTIVE → renew → OVERDUE → RETURNED through the API.
 
+The synthetic scenarios in `datagen/scenarios.py` repeat several of these transitions with
+Faker data and random member types (`tests/data/test_scenarios.py`): T3/T4 with the late-fee
+boundaries, T5 + X4 (`renew_twice`), X3 (`renew_overdue`) and X1 (`return_twice`).
+
 ## 5. Metamorphic relation (R8 – search)
 
 There is no simple expected list for "search 100 random books", so a relation is used instead:
@@ -98,9 +102,9 @@ Implemented in `datagen/quality.py::search_case_mismatches`, tested on 4 synthet
 |---|---|---|---|---|
 | R1 books | test_validators (ISBN, title, year, copies), test_service (duplicate ISBN) | test_add_invalid_book_returns_400, test_add_duplicate_book_returns_409 | – | edge-case books, validity |
 | R2 members | test_validators (name, e-mail, type), test_service (duplicate e-mail) | test_add_member_* | – | edge-case members, privacy |
-| R3 loan limit | test_student_can_hold_3_loans_but_not_4, test_staff_limit_is_10 | – | test_journey_student_reaches_loan_limit… | test_no_member_exceeds_the_loan_limit |
+| R3 loan limit | test_student_can_hold_3_loans_but_not_4, test_staff_limit_is_10 | – | test_journey_student_reaches_loan_limit… | test_no_member_exceeds_the_loan_limit, scenario `loan_limit` |
 | R4 loan period | test_loan_period_depends_on_member_type | test_borrow_returns_201_with_due_date | journey 1 | test_due_dates_and_fees_follow_the_rules |
-| R5 decision table | test_borrow_decision_table, 16 combinations, service tests | test_borrow_unavailable_book_returns_409 | journeys 2 and 3 | replay validity (HAS_OVERDUE) |
-| R6 late fee | test_late_fee_boundaries | test_late_return_returns_fee | journeys 1 and 2 | test_due_dates_and_fees_follow_the_rules |
-| R7 life cycle | test_loan_states (10 tests) | test_renew_twice_returns_409… | journey 1 | – |
+| R5 decision table | test_borrow_decision_table, 16 combinations, service tests | test_borrow_unavailable_book_returns_409 | journeys 2 and 3 | replay validity (HAS_OVERDUE), scenarios `overdue_blocks`, `no_copy_left`, `inactive_member` |
+| R6 late fee | test_late_fee_boundaries | test_late_return_returns_fee | journeys 1 and 2 | test_due_dates_and_fees_follow_the_rules, scenario `late_fee` (0, 1, 24, 25, 26 days + random) |
+| R7 life cycle | test_loan_states (10 tests) | test_renew_twice_returns_409… | journey 1 | scenarios `renew_twice`, `renew_overdue`, `return_twice` |
 | R8 search | test_search_is_case_insensitive, test_search_handles_turkish_i_letters | test_search_books_by_query | – | metamorphic search test |
