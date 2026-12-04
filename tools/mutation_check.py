@@ -39,6 +39,18 @@ MUTATIONS = [
      "limit check off by one"),
     ("M14", "library/models.py", "days_late = max(0, (today - self.due_date).days)",
      "days_late = max(0, (today - self.due_date).days - 1)", "one free late day"),
+    # M15-M20 were added AFTER datagen/scenarios.py was written. The scenarios were
+    # designed with M3, M7 and M13 in mind, so these new mutants check whether the
+    # synthetic data also catches bugs it was not designed for.
+    ("M15", "library/rules.py", '"staff": 10', '"staff": 9', "staff limit 10 -> 9"),
+    ("M16", "library/models.py", "self.due_date = self.due_date + timedelta",
+     "self.due_date = today + timedelta", "renewal counts from today, not from due date"),
+    ("M17", "library/service.py", "member.active = False", "member.active = True", "deactivation ignored"),
+    ("M18", "library/service.py", "m.email.lower() == email.lower()", "m.email == email",
+     "duplicate e-mail check case-sensitive"),
+    ("M19", "library/service.py", "if q in normalize_text(b.title) or q in normalize_text(b.author)]",
+     "if q in normalize_text(b.title)]", "search ignores the author"),
+    ("M20", "library/rules.py", '"staff": 28', '"staff": 21', "staff period 28 -> 21"),
 ]
 
 GROUPS = {"hand-written": ["-m", "unit or api or e2e"], "synthetic": ["-m", "data"]}
