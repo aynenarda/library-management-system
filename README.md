@@ -35,6 +35,7 @@ More commands:
 | `python -m datagen.report --old-search` | reproduce the Turkish "I" search defect |
 | `python tools/mutation_check.py` | hand-made mutation test, 20 mutants (about 2 minutes) |
 | `python -m library.api` | start the REST API on http://127.0.0.1:5000 |
+| `pip install -r report/requirements.txt` then `python report/figures.py` and `python report/build_report.py --student-number <no>` | rebuild the report from the course template into `report/out/` |
 
 ## Project structure
 
@@ -63,6 +64,7 @@ tools/mutation_check.py  small mutation test: are the tests able to fail?
 docs/test_design.md      test design techniques and traceability to requirements
 docs/evaluation.md       critical evaluation of the AI element (with numbers)
 reports/                 generated reports (data quality, mutation results)
+report/                  scripts that build the project report (Word) from the course template
 ```
 
 ## Test levels and numbers
