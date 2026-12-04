@@ -37,7 +37,7 @@ class _Builder:
         self.members, self.books, self.steps = [], [], []
 
     def member(self, member_type):
-        member_id = f"S{self.number:03d}{len(self.members) + 1}"
+        member_id = f"S{self.number:03d}-{len(self.members) + 1}"
         self.members.append({"member_id": member_id, "name": self.fake.name(),
                              "email": f"{self.fake.unique.user_name()}@{self.rng.choice(SAFE_DOMAINS)}",
                              "member_type": member_type})
